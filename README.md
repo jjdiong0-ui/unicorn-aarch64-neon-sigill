@@ -59,4 +59,4 @@ The first version of my patch only fixed the add/shift paths. Building and runni
 
 ## Reported upstream
 
-unicorn-engine/unicorn — issue link added once filed.
+Filed as unicorn-engine/unicorn#2534: https://github.com/unicorn-engine/unicorn/issues/2534
